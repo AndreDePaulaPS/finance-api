@@ -1,9 +1,9 @@
-package br.com.andre.finance_api.features.dashboard.data.service
+package br.com.andre.finance_api.features.dashboard.domain.service
 
 import br.com.andre.finance_api.features.dashboard.data.dto.DashboardResponseDto
 import br.com.andre.finance_api.features.dashboard.domain.contract.IDashboardService
 import br.com.andre.finance_api.features.transactions.data.mapper.toResponse
-import br.com.andre.finance_api.features.transactions.domain.repository.ITransactionRepository
+import br.com.andre.finance_api.features.transactions.data.repository.ITransactionRepository
 import org.springframework.stereotype.Service
 import java.math.BigDecimal
 import java.util.UUID

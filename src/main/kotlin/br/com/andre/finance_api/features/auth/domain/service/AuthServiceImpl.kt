@@ -1,4 +1,4 @@
-package br.com.andre.finance_api.features.auth.data.service
+package br.com.andre.finance_api.features.auth.domain.service
 
 import br.com.andre.finance_api.features.auth.data.dto.AuthResponseDto
 import br.com.andre.finance_api.features.auth.data.dto.LoginRequestDto
@@ -7,8 +7,7 @@ import br.com.andre.finance_api.features.auth.data.mapper.toEntity
 import br.com.andre.finance_api.features.auth.domain.contract.IAuthService
 import br.com.andre.finance_api.features.user.data.dto.UserResponseDto
 import br.com.andre.finance_api.features.user.data.mapper.toResponse
-import br.com.andre.finance_api.features.user.domain.repository.UserRepository
-import org.springframework.data.repository.findByIdOrNull
+import br.com.andre.finance_api.features.user.data.repository.UserRepository
 import org.springframework.stereotype.Service
 
 @Service

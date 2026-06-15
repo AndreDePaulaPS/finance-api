@@ -1,4 +1,4 @@
-package br.com.andre.finance_api.features.user.domain.repository
+package br.com.andre.finance_api.features.user.data.repository
 
 import br.com.andre.finance_api.features.user.domain.entity.UserEntity
 import org.springframework.data.jpa.repository.JpaRepository

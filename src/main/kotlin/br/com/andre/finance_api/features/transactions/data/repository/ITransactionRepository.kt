@@ -1,4 +1,4 @@
-package br.com.andre.finance_api.features.transactions.domain.repository
+package br.com.andre.finance_api.features.transactions.data.repository
 
 import br.com.andre.finance_api.features.transactions.domain.entity.TransactionEntity
 import br.com.andre.finance_api.features.user.domain.entity.UserEntity

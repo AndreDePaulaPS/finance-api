@@ -1,13 +1,13 @@
-package br.com.andre.finance_api.features.transactions.data.service
+package br.com.andre.finance_api.features.transactions.domain.service
 
 import br.com.andre.finance_api.features.transactions.data.dto.TransactionRequestDto
 import br.com.andre.finance_api.features.transactions.data.dto.TransactionResponseDto
 import br.com.andre.finance_api.features.transactions.data.mapper.toEntity
 import br.com.andre.finance_api.features.transactions.data.mapper.toResponse
-import br.com.andre.finance_api.features.transactions.domain.repository.ITransactionRepository
+import br.com.andre.finance_api.features.transactions.data.repository.ITransactionRepository
 import br.com.andre.finance_api.features.transactions.domain.contract.ITransactionService
 import br.com.andre.finance_api.features.transactions.domain.entity.TransactionEntity
-import br.com.andre.finance_api.features.user.domain.repository.UserRepository
+import br.com.andre.finance_api.features.user.data.repository.UserRepository
 import jakarta.persistence.EntityNotFoundException
 import org.springframework.stereotype.Service
 import java.util.UUID

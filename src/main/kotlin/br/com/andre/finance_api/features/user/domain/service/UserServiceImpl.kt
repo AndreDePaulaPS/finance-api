@@ -1,9 +1,9 @@
-package br.com.andre.finance_api.features.user.data.service
+package br.com.andre.finance_api.features.user.domain.service
 
 import br.com.andre.finance_api.features.user.data.dto.UserResponseDto
 import br.com.andre.finance_api.features.user.data.mapper.toResponse
 import br.com.andre.finance_api.features.user.domain.contract.IUserService
-import br.com.andre.finance_api.features.user.domain.repository.UserRepository
+import br.com.andre.finance_api.features.user.data.repository.UserRepository
 import jakarta.persistence.EntityNotFoundException
 import org.springframework.data.repository.findByIdOrNull
 import org.springframework.stereotype.Service
